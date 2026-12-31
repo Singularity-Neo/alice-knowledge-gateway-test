@@ -1,0 +1,13 @@
+# ALICE Knowledge Gateway
+
+Synthetic fixture only. No real vault material.
+
+
+---
+# fictional-experiment
+
+# Fictional experiment
+Project: Nebula Garden.
+Verification phrase: VIOLET-COMPASS-7429.
+No real project data.
+
